@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain_ollama
+requests
+langchain_community
+beautifulsoup4
+transformers
+chromadb
